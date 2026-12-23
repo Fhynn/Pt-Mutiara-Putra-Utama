@@ -1,4 +1,4 @@
-# Website & CMS PT. Mutiara Putra Utama
+# PT Mutiara Putra Utama — Website and CMS
 
 Aplikasi full-stack Next.js untuk website publik P3MI dan CMS admin MPU. Konten publik bersumber dari materi klien, sementara status program, lowongan, testimoni, dan data yang belum terverifikasi tidak dibuat-buat.
 
